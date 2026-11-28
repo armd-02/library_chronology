@@ -1836,7 +1836,7 @@ class CMapMaker extends IndoorControl {
             return;
         }
         mapLibre.setPlaybackMarker(coordinates, poiCont.getIcon(poi.geojson.properties));
-        mapLibre.panTo(coordinates, Math.min(400, Conf.listTable.playback.timer / this.playbackSpeed / 2));
+        mapLibre.panToPlaybackEntry(coordinates, Conf.listTable.playback.timer / this.playbackSpeed);
     }
 
     playback() {
