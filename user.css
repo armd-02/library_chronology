@@ -204,6 +204,9 @@ img.slide {
 
 #listArea .list-group-item[aria-current="true"] .list-facility-name {
     color: #503009;
+}
+
+#listAccordion:not(:has(#timelinePlaybackSummary:not([hidden]))) #listArea .list-group-item[aria-current="true"] .list-facility-name {
     font-weight: 700;
 }
 
@@ -212,6 +215,19 @@ img.slide {
     color: #503009;
     font-size: .8rem;
     overflow-wrap: anywhere;
+}
+
+#timelinePlaybackSummary {
+    flex: 0 0 auto;
+    block-size: 2.65rem;
+    overflow: auto;
+    contain: strict;
+    background-color: #faf5eb;
+}
+
+#timelinePlaybackSummary .timeline-entry-details {
+    margin: 0;
+    padding: .15rem .5rem;
 }
 
 .timeline-map-marker {

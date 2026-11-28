@@ -131,6 +131,10 @@
         "ja": "図書館年表",
         "en": "Library chronology"
     },
+    "chronologyPlaybackSummary": {
+        "ja": "年表の補足情報",
+        "en": "Chronology entry details"
+    },
     "chronologyNoLocation": {
         "ja": "この項目には地図上の位置が登録されていません。",
         "en": "This entry has no location on the map."

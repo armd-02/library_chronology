@@ -1830,7 +1830,8 @@ class CMapMaker extends IndoorControl {
             .filter(([field]) => String(activity?.[field] ?? "").trim())
             .map(([field, label]) => `${glot.get(label)}　${activity[field]}`);
         if (!coordinates) lines.push(glot.get("chronologyNoLocation"));
-        listTable.showPlaybackEntry(id, lines);
+        const summary = document.getElementById("timelinePlaybackSummary");
+        listTable.showPlaybackEntry(id, lines, summary);
         if (!coordinates) {
             mapLibre.setPlaybackMarker(null);
             return;
