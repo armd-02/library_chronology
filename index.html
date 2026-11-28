@@ -34,7 +34,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.0/dist/maplibre-gl.min.css" />
     <link rel="stylesheet" href="system.css?ver=20261118-library-02" />
-<script type="module" src="./loader.module.js?ver=20261128-library-03"></script>
+<script type="module" src="./loader.module.js?ver=20261128-library-04"></script>
 </head>
 
 <body>
@@ -154,7 +154,8 @@
                                     aria-label="年表の補足情報" data-glot-aria-label="chronologyPlaybackSummary"></div>
 
                                 <!-- リスト -->
-                                <div class="col-12 p-0" id="listArea"></div>
+                                <div class="col-12 p-0" id="listArea" data-virtual-rows tabindex="0"
+                                    aria-labelledby="listTitle"></div>
 
                                 <!-- ダウンロード -->
                                 <div class="col-12 text-center" id="list_download">

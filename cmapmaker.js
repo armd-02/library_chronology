@@ -1785,6 +1785,8 @@ class CMapMaker extends IndoorControl {
     }
 
     getPlaybackStartIndex() {
+        const viewportIndex = listTable.getViewportStartIndex();
+        if (viewportIndex !== null) return viewportIndex;
         const pane = document.getElementById("listArea");
         const rows = document.querySelector("#listArea .list-group")?.children;
         if (!rows?.length || pane.scrollTop < 1) return 0;

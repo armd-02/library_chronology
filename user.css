@@ -163,6 +163,16 @@ img.slide {
     overscroll-behavior-y: contain;
 }
 
+#listArea:has(> .virtual-list-rows) {
+    max-block-size: 100vh;
+    overflow-anchor: none;
+}
+
+#listArea .virtual-list-rows > .list-group-item {
+    border-top-width: 0;
+    border-bottom-width: 1px;
+}
+
 #list_playback_control {
     background-color: #faf5eb;
 }
